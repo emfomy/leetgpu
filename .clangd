@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - "-std=c++17"
+    - "-I/Users/emfo/cuda/include"
+    - "-include/Users/emfo/cuda/cuda_shim.h"
+    - "-nocudainc"
+    - "-nocudalib"
+
+Diagnostics:
+  Suppress:
+    - kern_call_not_global_function
